@@ -1,6 +1,8 @@
 import React, { useState, useEffect, useRef } from "react";
 import { motion, useScroll, useTransform, useSpring, useMotionValueEvent, AnimatePresence } from "framer-motion";
 import { Volume2, VolumeX, ArrowRight } from "lucide-react";
+import forestDeep from "@assets/WhatsApp_Image_2026-05-23_at_1.16.46_PM_1779529629390.jpeg";
+import forestFlat from "@assets/WhatsApp_Image_2026-05-23_at_1.16.46_PM_(1)_1779529619902.jpeg";
 import { BelowFold } from "@/components/BelowFold";
 
 // Add a simple hook for scroll progress based on element bounds
@@ -106,12 +108,13 @@ const FloatingParticles = () => {
       {particles.map((p) => (
         <motion.div
           key={p.id}
-          className="absolute rounded-full bg-[#c8a96e]"
+          className="absolute rounded-full"
           style={{
+            backgroundColor: p.id % 2 === 0 ? "#d4c87a" : "#9ab87a",
             left: `${p.x}%`,
             width: p.size,
             height: p.size,
-            filter: "blur(1px)",
+            filter: "blur(0.5px)",
             opacity: 0.4
           }}
           animate={{
@@ -387,6 +390,11 @@ export default function Home() {
   const scrollProgress = useScrollProgress(containerRef);
   
   const [soundEnabled, setSoundEnabled] = useState(false);
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    const t = setTimeout(() => setMounted(true), 100);
+    return () => clearTimeout(t);
+  }, []);
 
   // Derived values for the scene transitions
   
@@ -395,9 +403,9 @@ export default function Home() {
   
   // Scene 5: Grayscale filter (0 to 1 grayscale initially, transitioning back to 0 between 65% and 80%)
   const getGrayscale = () => {
-    if (scrollProgress < 0.6) return 0.8;
-    if (scrollProgress >= 0.6 && scrollProgress <= 0.75) {
-      return 0.8 - ((scrollProgress - 0.6) / 0.15) * 0.8;
+    if (scrollProgress < 0.6) return 1;
+    if (scrollProgress >= 0.6 && scrollProgress <= 0.8) {
+      return 1 - ((scrollProgress - 0.6) / 0.2);
     }
     return 0;
   };
@@ -438,25 +446,57 @@ export default function Home() {
       <div ref={containerRef} className="h-[600vh] w-full relative" data-testid="container-hero-scroll">
         
         {/* Sticky viewport for Hero sequence */}
-        <div className="sticky top-0 h-screen w-full overflow-hidden">
+        <motion.div 
+          className="sticky top-0 h-screen w-full overflow-hidden"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: mounted ? 1 : 0 }}
+          transition={{ duration: 1.5, ease: 'easeOut' }}
+        >
           
           {/* Main background gradient and filter container */}
           <div 
-            className="absolute inset-0 transition-all duration-100 ease-linear"
-            style={{ 
-              filter: `grayscale(${getGrayscale()})`,
-              background: `linear-gradient(to top, #0a1a0a, #1a3520, #2d5a3d)`
-            }}
+            className="absolute inset-0 overflow-hidden"
+            style={{ filter: `grayscale(${getGrayscale()})` }}
           >
-            {/* God rays */}
-            <div className="absolute top-0 left-0 w-full h-full opacity-30 pointer-events-none mix-blend-overlay"
-                 style={{ background: 'radial-gradient(ellipse at 50% -20%, #c8a96e 0%, transparent 60%)' }} />
-                 
-            {/* Fog at bottom */}
-            <div className="absolute bottom-0 left-0 w-full h-1/3 bg-gradient-to-t from-[#0a1a0a] to-transparent z-10" />
+            {/* Layer 1: Deep background atmosphere — forestDeep image, centered, slight parallax */}
+            <motion.div
+              className="absolute inset-0 w-full h-full"
+              style={{
+                backgroundImage: `url(${forestDeep})`,
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+                y: scrollProgress * -30,
+                scale: 1.05,
+              }}
+            />
+
+            {/* Layer 2: Darkening vignette overlay — pulls darkness into corners */}
+            <div className="absolute inset-0 pointer-events-none"
+              style={{ background: 'radial-gradient(ellipse at center, transparent 30%, rgba(5,10,6,0.7) 100%)' }}
+            />
             
+            {/* Layer 3: Flat forest foreground overlay — partial opacity, blended over top */}
+            <motion.div
+              className="absolute inset-0 w-full h-full"
+              style={{
+                backgroundImage: `url(${forestFlat})`,
+                backgroundSize: "cover",
+                backgroundPosition: "center bottom",
+                opacity: 0.35,
+                mixBlendMode: "multiply",
+                y: scrollProgress * -60,
+              }}
+            />
+
+            {/* Layer 4: God rays from top center — additive warm light */}
+            <div className="absolute top-0 left-0 w-full h-full opacity-40 pointer-events-none"
+              style={{ background: 'radial-gradient(ellipse 60% 80% at 50% -10%, rgba(200, 180, 120, 0.5) 0%, transparent 65%)' }}
+            />
+            
+            {/* Layer 5: Bottom fog/darkness gradient */}
+            <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#050a06] to-transparent pointer-events-none z-10" />
+
             {/* Visual Layers */}
-            <BambooStalks />
             <FloatingParticles />
             <Fireflies />
             
@@ -466,8 +506,8 @@ export default function Home() {
             
             {/* Warm overlay sweeps in at Scene 5 */}
             <div 
-              className="absolute inset-0 bg-[#c8a96e] pointer-events-none mix-blend-overlay z-40 transition-opacity duration-100"
-              style={{ opacity: getWarmthOpacity() }}
+              className="absolute inset-0 pointer-events-none mix-blend-overlay z-40 transition-opacity duration-100"
+              style={{ opacity: getWarmthOpacity(), background: 'rgba(200, 160, 80, 1)' }}
             />
           </div>
 
@@ -487,8 +527,8 @@ export default function Home() {
               className="absolute inset-0 flex items-center justify-center px-4 text-center"
               style={{ opacity: getTextOpacity(0, 0.05, 0.12, 0.15), transform: `translateY(${(scrollProgress) * -50}px)` }}
             >
-              <h2 className="font-serif italic text-4xl md:text-5xl lg:text-6xl font-light text-[#f2f0e6]">
-                Every structure begins with nature.
+              <h2 className="font-serif italic text-4xl md:text-6xl lg:text-7xl font-light text-[#f2f0e6]" style={{ textShadow: '0 2px 40px rgba(0,0,0,0.8)' }}>
+                Architecture Grown From Nature
               </h2>
             </div>
 
@@ -540,7 +580,7 @@ export default function Home() {
                 visibility: scrollProgress > 0.8 ? 'visible' : 'hidden'
               }}
             >
-              <h1 className="font-serif text-6xl md:text-8xl lg:text-[10rem] font-light tracking-tight text-[#f2f0e6] mb-6 drop-shadow-xl">
+              <h1 className="font-serif text-6xl md:text-8xl lg:text-[10rem] font-light tracking-tight text-[#f2f0e6] mb-6 drop-shadow-xl" style={{ textShadow: '0 0 120px rgba(200,160,80,0.3), 0 2px 40px rgba(0,0,0,0.8)' }}>
                 BAANS INFRA
               </h1>
               <p className="font-sans text-xl md:text-2xl font-light tracking-widest text-[#c8a96e] uppercase mb-16">
@@ -575,7 +615,7 @@ export default function Home() {
             </div>
           </div>
 
-        </div>
+        </motion.div>
       </div>
 
       {/* BELOW THE FOLD SECTION */}
