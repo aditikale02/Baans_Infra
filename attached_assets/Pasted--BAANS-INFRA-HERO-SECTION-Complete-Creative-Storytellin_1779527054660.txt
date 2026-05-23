@@ -1,0 +1,177 @@
+# BAANS INFRA — HERO SECTION
+## Complete Creative, Storytelling & Animation Direction Report
+
+---
+
+> *"The user does not open a website. They witness architecture being born."*
+
+---
+
+## 01. THE CORE CONCEPT
+
+**The hero section tells one complete story:**
+
+```
+BAMBOO FOREST  →  HUMAN DISCOVERY  →  SKETCH EMERGENCE  →  WEAVING  →  COLOR RETURNS  →  MASTERPIECE REVEALED
+```
+
+This is not an animation sequence.
+This is a **narrative arc** — controlled entirely by the user's scroll.
+
+Every pixel the user scrolls forward = one moment closer to the birth of architecture.
+Every element they see = one chapter of the story.
+
+The emotional journey:
+
+| Stage | Emotion |
+|---|---|
+| Opening forest | Mystery, calm, intrigue |
+| Human figures appear | Warmth, humanity, craft |
+| Sketch lines emerge | Curiosity, intelligence |
+| Weaving begins | Wonder, engineering awe |
+| Color returns | Life, emotion, warmth |
+| Full reveal | Awe, inspiration, desire |
+
+---
+
+## 02. TECHNICAL STRUCTURE OF THE HERO
+
+The hero section is a **scroll-pinned full-screen experience.**
+
+It does NOT scroll away.
+
+Instead, the content WITHIN it transforms as the user scrolls.
+
+**Implementation Logic:**
+
+```
+Section height: 600vh (6x viewport height)
+Position: sticky, top: 0
+Scroll progress: 0% to 100% drives all animations
+```
+
+The user scrolls through **600 viewport heights** of content while the screen stays fixed.
+The scroll position is the **timeline controller** — like scrubbing through a film.
+
+**Scroll Progress Breakdown:**
+
+| Progress | Scene |
+|---|---|
+| 0% – 15% | Scene 1: Bamboo forest, atmospheric entry |
+| 15% – 30% | Scene 2: Human figures enter — weaving, crafting |
+| 30% – 50% | Scene 3: Sketch lines emerge over the forest |
+| 50% – 65% | Scene 4: Weaving animation, structure formation |
+| 65% – 80% | Scene 5: Color returns, warmth floods in |
+| 80% – 100% | Scene 6: Full architectural reveal + title |
+
+---
+
+## 03. SCENE-BY-SCENE STORYTELLING
+
+---
+
+### SCENE 1 — THE FOREST
+**"Raw Nature. Untouched. Alive."**
+
+*Scroll progress: 0% – 15%*
+
+---
+
+**Visual Description:**
+
+The user lands on a fullscreen bamboo forest.
+Not a photograph. Not a 3D render.
+
+A **stylized illustrated/animated forest** — inspired by the reference images shared.
+
+The aesthetic sits between:
+- **Studio Ghibli atmospheric illustration** (Image 1, Image 6 references)
+- **Cinematic painted nature**
+- **Anime-quality environmental art**
+
+This is important. NOT photorealistic. NOT generic stock footage.
+A **crafted, illustrated world** — which immediately signals: *this brand is artistic.*
+
+**What the user sees:**
+
+```
+Deep dark background — almost black-green at the base
+Bamboo stalks rising vertically — slightly animated, gentle sway
+Soft God rays of light filtering through the canopy
+Floating dust particles drifting slowly
+Subtle fog/mist rolling across the ground
+Firefly-like light particles (inspired by Image 1 — the small glowing lights)
+Deep forest depth — foreground stalks darker, background lighter, misty
+```
+
+**Layering System (parallax depth):**
+
+```
+Layer 1 (closest) — Dark bamboo silhouettes, move fastest on scroll
+Layer 2 (mid) — Main bamboo grove, moderate movement
+Layer 3 (far) — Misty light, almost still
+Layer 4 (deepest) — God rays, barely move
+```
+
+This creates genuine depth — the forest feels three-dimensional.
+
+**Animation Details:**
+
+- Bamboo sway: CSS keyframe animation, 8–12s cycle, organic timing
+- God rays: opacity pulse, 6s cycle, very subtle
+- Particles: float upward, randomized timing, 3–8s each
+- Fog: slow horizontal drift, 20s cycle
+
+**Typography appearing at this stage:**
+
+```
+BAANS INFRA
+```
+
+Ultra-thin serif. Very small. Top left corner. Barely visible.
+Logo appears — then fades back slightly as scene evolves.
+
+**Tagline fades in slowly:**
+
+```
+"Every structure begins with nature."
+```
+
+Font: Cormorant Garamond, italic, large, very light weight.
+Centered. Fades in over 2 seconds. Stays visible through Scene 1.
+
+**Ambient Sound (optional but powerful):**
+- Forest ambience
+- Subtle wind
+- Bamboo rustling
+- No music yet — pure nature sounds
+- Toggle control — not autoplay
+
+---
+
+### SCENE 2 — THE HUMAN FIGURES
+**"Craftsmanship has a face."**
+
+*Scroll progress: 15% – 30%*
+
+---
+
+**This is the most emotionally differentiating scene.**
+
+As the user scrolls deeper into the forest, **small animated human figures appear.**
+
+These are NOT photographic humans.
+They are **minimalist line-drawn animated characters** — inspired directly by the reference sketch you shared (Image 7 — the white line figure).
+
+**Character Style:**
+
+```
+White/cream outline only — no fill
+Stroke-based illustration
+Simple but expressive proportions
+Reminiscent of: cave painting, architectural sketch figures, editorial illustration
+```
+
+**What the figures are doing:**
+
+This is critical. Each figure tell...
