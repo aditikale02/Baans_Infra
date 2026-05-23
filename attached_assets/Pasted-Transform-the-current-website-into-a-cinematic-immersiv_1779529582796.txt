@@ -1,0 +1,268 @@
+Transform the current website into a cinematic, immersive luxury bamboo architecture experience.
+The current UI feels visually dull, flat, and too static. The goal is to make the website feel alive, premium, emotional, and architecturally powerful while maintaining elegance and minimalism.
+
+OVERALL CREATIVE DIRECTION:
+The website should feel like:
+
+* nature evolving into architecture
+* organic futurism
+* cinematic architectural storytelling
+* engineered craftsmanship
+* immersive eco-luxury
+
+The experience should NOT feel:
+
+* corporate
+* template-based
+* overly commercial
+* generic eco website
+* flat modern UI
+
+The website should emotionally communicate:
+“Architecture grown from nature.”
+
+---
+
+## MAIN HERO SECTION REDESIGN
+
+Completely redesign the hero section into a cinematic storytelling experience.
+
+The hero should begin inside an atmospheric bamboo forest environment.
+
+VISUAL DIRECTION:
+
+* Deep cinematic bamboo forest
+* Soft fog and atmospheric depth
+* Floating particles/dust
+* Layered bamboo silhouettes
+* Warm sunlight rays
+* Slight environmental movement
+* Calm luxury atmosphere
+* Organic motion and immersive depth
+
+The hero should feel alive and immersive, not static.
+
+Add strong depth composition:
+
+* foreground bamboo silhouettes
+* blurred depth layers
+* midground environmental details
+* distant atmospheric background
+* soft cinematic lighting
+
+Use smooth parallax movement to create spatial depth.
+
+---
+
+## STORYTELLING EXPERIENCE
+
+The hero should tell a visual story while scrolling.
+
+PHASE 1:
+Start with raw nature.
+The user sees only the bamboo forest environment.
+
+PHASE 2:
+As the user scrolls, subtle sketch-like architectural lines begin appearing naturally within the environment.
+
+The sketch lines should feel:
+
+* elegant
+* artistic
+* architectural
+* organic
+* poetic
+
+NOT technical CAD drawings.
+
+Use:
+
+* hand-drawn architectural strokes
+* parametric curves
+* woven geometric lines
+* flowing structural forms
+
+PHASE 3:
+The sketch slowly evolves into bamboo structure formation.
+
+The bamboo begins:
+
+* weaving
+* bending
+* interlocking
+* tension-forming
+* evolving into architecture
+
+This should feel intelligent and engineered.
+
+PHASE 4:
+Slowly transition from monochrome sketch aesthetics into rich cinematic realism.
+
+The color should gradually return:
+
+* warm bamboo textures
+* sunlight
+* realistic shadows
+* natural material depth
+* cinematic atmosphere
+
+PHASE 5:
+Reveal the final architectural masterpiece.
+
+The final reveal should feel monumental and emotional.
+
+The architecture should appear:
+
+* futuristic
+* organic
+* handcrafted
+* structurally impossible
+* elegant
+* alive
+
+The reveal should happen gradually with delayed pacing.
+
+Do NOT instantly show the full structure.
+
+---
+
+## TYPOGRAPHY
+
+Use elegant luxury typography.
+
+HEADINGS:
+Use premium serif typography similar to:
+
+* Cormorant Garamond
+* Canela
+* Bodoni style
+
+BODY:
+Use minimal modern sans-serif typography similar to:
+
+* Inter
+* Satoshi
+* General Sans
+
+Typography should feel:
+
+* editorial
+* architectural
+* cinematic
+* premium
+
+---
+
+## HERO TEXT
+
+Keep text minimal and powerful.
+
+Possible main headings:
+
+* “Architecture Grown From Nature”
+* “Where Nature Becomes Structure”
+* “The Future Can Grow Naturally”
+
+Use minimal supporting text.
+
+Avoid large paragraphs.
+
+---
+
+## MOTION DESIGN
+
+Motion should feel:
+
+* slow
+* immersive
+* intentional
+* luxurious
+* alive
+
+Add:
+
+* smooth cinematic transitions
+* soft environmental movement
+* floating particles
+* breathing animations
+* layered parallax
+* gradual reveals
+
+Avoid:
+
+* aggressive animations
+* flashy effects
+* fast transitions
+* excessive motion
+
+---
+
+## LIGHTING & COLOR
+
+Current website lighting feels flat.
+
+Introduce cinematic lighting contrast:
+
+* warm sunlight rays
+* deep shadows
+* atmospheric highlights
+* soft glow
+* golden-hour tones
+
+PRIMARY COLOR PALETTE:
+
+* deep forest black
+* warm bamboo gold
+* earthy brown
+* muted olive green
+* soft off-white
+* cinematic amber lighting
+
+Avoid:
+
+* bright green overload
+* neon colors
+* flat white backgrounds
+* generic gradients
+
+---
+
+## LAYOUT IMPROVEMENTS
+
+The layout should feel more editorial and architectural.
+
+Avoid:
+
+* rigid grids
+* boxed sections
+* repetitive cards
+* centered layouts everywhere
+
+Use:
+
+* asymmetrical composition
+* layered elements
+* cinematic spacing
+* overlapping visuals
+* large whitespace
+* immersive transitions between sections
+
+---
+
+## PREMIUM FEEL DETAILS
+
+Add subtle luxury details:
+
+* cinematic loader
+* smooth scrolling
+* immersive section transitions
+* custom cursor interactions
+* subtle hover movement
+* environmental depth
+* atmospheric visual rhythm
+
+The entire experience should feel:
+like entering a living architectural world rather than browsing a normal website.
+
+FINAL GOAL:
+Create a world-class immersive bamboo architecture experience that feels emotional, cinematic, futuristic, and deeply connected to nature and craftsmanship.
