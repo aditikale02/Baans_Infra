@@ -1,0 +1,1454 @@
+# BAANS INFRA — COMPLETE LANDING PAGE STRUCTURE REPORT
+
+## Remaining Sections After Hero Section
+
+---
+
+> *"The hero introduces the philosophy. The remaining landing page proves the world behind it."*
+
+---
+
+# 01. OVERALL LANDING PAGE FLOW
+
+The website should NOT feel like separate sections stacked vertically.
+
+It should feel like:
+
+```text
+A cinematic architectural journal
++
+A luxury design documentary
++
+An immersive studio experience
+```
+
+The page must breathe.
+
+No clutter.
+No overly boxed UI.
+No startup-style cards everywhere.
+No heavy corporate feeling.
+
+The experience should communicate:
+
+```text
+Craftsmanship
+Nature
+Luxury
+Warmth
+Humanity
+Timelessness
+Architectural intelligence
+```
+
+---
+
+# 02. COMPLETE LANDING PAGE STRUCTURE
+
+```text
+1. Hero Section (Already Created)
+2. Philosophy / Vision Section
+3. Signature Principles Section
+4. Featured Architectural Showcase
+5. Process / Journey Timeline
+6. Materials & Sustainability Section
+7. Featured Projects Grid
+8. Human Craftsmanship Section
+9. Studio / Team Story
+10. Press & Recognition
+11. Testimonials
+12. FAQ Section
+13. CTA Experience Banner
+14. Footer
+```
+
+---
+
+# 03. PHILOSOPHY / VISION SECTION
+
+## Purpose
+
+This section calms the user after the cinematic hero.
+
+The hero created emotion.
+Now this section creates trust.
+
+This section answers:
+
+```text
+Who are we?
+Why bamboo?
+What do we believe?
+```
+
+---
+
+# Layout Direction
+
+Inspired by:
+
+* Pablo Luna Studio minimal spacing
+* IBUKU editorial typography
+* Green Ocean nature-based presentation
+
+## Structure
+
+```text
+Large breathing whitespace
+Centered typography
+Architectural sketch illustration
+Minimal paragraph width
+```
+
+---
+
+# Visual Composition
+
+## TOP
+
+Small section label:
+
+```text
+OUR PHILOSOPHY
+```
+
+Tiny uppercase.
+Letter spaced.
+Muted gold color.
+
+---
+
+## CENTER
+
+Large editorial statement:
+
+```text
+"We do not force architecture onto nature.
+We discover the architecture already hidden within it."
+```
+
+Typography:
+
+```css
+font-family: Cormorant Garamond;
+font-size: clamp(2.8rem, 5vw, 5rem);
+font-style: italic;
+font-weight: 300;
+line-height: 1.15;
+text-align: center;
+max-width: 1100px;
+```
+
+---
+
+## BOTTOM
+
+Below statement:
+
+```text
+A delicate hand-drawn bamboo landscape illustration
+```
+
+NOT highly detailed.
+Minimal.
+Ink sketch aesthetic.
+
+Very similar to:
+
+* Pablo Luna decorative sketch dividers
+* Architectural notebook drawings
+
+---
+
+# Animation Direction
+
+As user scrolls:
+
+```text
+Text fades upward slowly
+Illustration draws itself using SVG stroke animation
+Very subtle parallax on sketch
+```
+
+Duration:
+Elegant.
+Slow.
+Never aggressive.
+
+---
+
+# 04. SIGNATURE PRINCIPLES SECTION
+
+## Purpose
+
+This section explains:
+
+```text
+What makes the studio different?
+```
+
+Should feel:
+
+```text
+Calm
+Intelligent
+Craft-driven
+Minimal
+```
+
+---
+
+# Layout Structure
+
+4-column minimalist principles layout.
+
+Inspired by:
+
+* Pablo Luna icon philosophy section
+* Luxury editorial grids
+
+---
+
+# Each Principle Card
+
+Each principle contains:
+
+```text
+1. Hand-drawn icon
+2. Principle title
+3. Short poetic explanation
+```
+
+---
+
+# Recommended Principles
+
+## 01 — Nature First
+
+Icon:
+Minimal bamboo leaf.
+
+Text:
+
+```text
+Every structure begins by understanding the land,
+light, wind, and rhythm of nature.
+```
+
+---
+
+## 02 — Deep Craftsmanship
+
+Icon:
+Hand weaving bamboo.
+
+Text:
+
+```text
+Every joint, weave, and curve reflects
+human precision and patience.
+```
+
+---
+
+## 03 — Emotional Architecture
+
+Icon:
+Circular harmony symbol.
+
+Text:
+
+```text
+Spaces are designed not only to function,
+but to emotionally transform the people inside them.
+```
+
+---
+
+## 04 — Sustainability
+
+Icon:
+Organic ecosystem symbol.
+
+Text:
+
+```text
+Architecture should regenerate the earth,
+not compete against it.
+```
+
+---
+
+# Visual Style
+
+Cards should NOT feel boxed.
+
+Instead:
+
+```css
+background: transparent;
+border: none;
+```
+
+Use:
+
+```text
+Soft separators
+Huge whitespace
+Thin typography
+Minimal icons
+```
+
+---
+
+# Hover Animation
+
+```text
+Icon gently rotates 2deg
+Text lifts upward 6px
+Subtle glow behind icon
+```
+
+Very soft.
+Luxury motion.
+
+---
+
+# 05. FEATURED ARCHITECTURAL SHOWCASE
+
+## Purpose
+
+This is the FIRST major visual payoff after philosophy.
+
+The user should finally experience:
+
+```text
+The architecture itself
+Large scale
+Beauty
+Atmosphere
+```
+
+This section must feel immersive.
+
+---
+
+# Layout Concept
+
+Large cinematic image showcase.
+
+Inspired by:
+
+* Green Ocean architecture galleries
+* IBUKU project storytelling
+* Minimal luxury portfolios
+
+---
+
+# Structure
+
+```text
+Full-width image container
+Rounded soft corners
+Massive landscape visuals
+Minimal UI
+```
+
+---
+
+# Composition
+
+## LEFT
+
+Architectural project title.
+
+Example:
+
+```text
+The Floating Pavilion
+```
+
+Below:
+
+```text
+Bali, Indonesia
+2026
+Bamboo Hospitality Architecture
+```
+
+---
+
+## RIGHT
+
+Short poetic narrative:
+
+```text
+Designed to breathe with the surrounding forest,
+the pavilion invites light, wind, and nature
+to become part of the living experience.
+```
+
+---
+
+## BELOW
+
+Massive cinematic image slider.
+
+Image ratio:
+
+```text
+16:9
+```
+
+Rounded corners:
+
+```css
+border-radius: 32px;
+```
+
+---
+
+# Image Animation
+
+As user scrolls:
+
+```text
+Image slowly zooms 1.05 scale
+Light parallax movement
+Soft brightness transitions
+```
+
+---
+
+# Gallery Navigation
+
+Very minimal.
+
+Only:
+
+```text
+←      01 / 05      →
+```
+
+Thin typography.
+No large arrows.
+
+---
+
+# 06. PROCESS / JOURNEY SECTION
+
+## Purpose
+
+This section explains:
+
+```text
+How the studio works
+```
+
+It should feel:
+
+```text
+Architectural
+Systematic
+Human
+Thoughtful
+```
+
+---
+
+# Layout Direction
+
+Horizontal timeline OR vertical storytelling path.
+
+Inspired by:
+
+* Pablo Luna process section
+* Architecture case-study layouts
+
+---
+
+# Stages
+
+## 01 — Land Understanding
+
+```text
+Studying sunlight, wind, terrain,
+and surrounding ecology.
+```
+
+---
+
+## 02 — Concept Sketching
+
+```text
+Transforming observations into
+organic structural ideas.
+```
+
+---
+
+## 03 — Material Research
+
+```text
+Selecting bamboo species and
+construction systems.
+```
+
+---
+
+## 04 — Craftsmanship
+
+```text
+Hand-built weaving, joining,
+and structural detailing.
+```
+
+---
+
+## 05 — Final Experience
+
+```text
+Creating architecture that feels alive.
+```
+
+---
+
+# Visual Direction
+
+Use:
+
+```text
+Sketch diagrams
+Tiny architectural annotations
+Material illustrations
+Organic connecting lines
+```
+
+The section should resemble:
+
+```text
+An architect's notebook
+```
+
+---
+
+# Animation
+
+As user scrolls:
+
+```text
+Timeline draws itself
+Icons appear progressively
+Sketches animate with line-drawing effect
+```
+
+---
+
+# 07. MATERIALS & SUSTAINABILITY SECTION
+
+## Purpose
+
+This section builds credibility.
+
+It answers:
+
+```text
+Why bamboo?
+Why sustainable architecture?
+```
+
+---
+
+# Layout Structure
+
+Two-column asymmetric editorial layout.
+
+---
+
+# LEFT SIDE
+
+Large atmospheric bamboo image.
+
+Could show:
+
+```text
+Close-up bamboo weaving
+Material texture
+Craft detail
+Sunlight through bamboo
+```
+
+---
+
+# RIGHT SIDE
+
+Educational storytelling.
+
+Section title:
+
+```text
+The Intelligence of Bamboo
+```
+
+Below:
+
+```text
+Bamboo combines flexibility,
+strength, rapid regeneration,
+and natural beauty into one of
+the world's most sustainable materials.
+```
+
+---
+
+# Metrics Grid
+
+Minimal stat cards:
+
+```text
+3x Faster Regrowth
+52 MPa Tensile Strength
+Carbon Negative
+Naturally Renewable
+```
+
+---
+
+# Visual Style
+
+Avoid startup statistic blocks.
+
+Instead:
+
+```text
+Elegant typography
+Thin separators
+Warm earthy colors
+```
+
+---
+
+# 08. FEATURED PROJECTS GRID
+
+## Purpose
+
+The user now wants exploration.
+
+This section becomes:
+
+```text
+The portfolio gateway
+```
+
+---
+
+# Layout Style
+
+Editorial masonry grid.
+
+Inspired by:
+
+* IBUKU publications
+* Green Ocean image layouts
+* Luxury architecture portfolios
+
+---
+
+# Grid Structure
+
+```text
+Mix of:
+Large vertical cards
+Wide landscape cards
+Smaller supporting cards
+```
+
+Avoid equal boxes.
+
+The grid should feel organic.
+
+---
+
+# Each Project Card
+
+Contains:
+
+```text
+Image
+Project Name
+Location
+Category
+Year
+```
+
+---
+
+# Hover Interaction
+
+On hover:
+
+```text
+Image slightly zooms
+Warm overlay appears
+Text slides upward
+Cursor changes to circular "View Project"
+```
+
+---
+
+# Scroll Animation
+
+Cards reveal progressively.
+
+Not simultaneously.
+
+Use:
+
+```text
+Fade + upward translate
+Small stagger delays
+```
+
+---
+
+# 09. HUMAN CRAFTSMANSHIP SECTION
+
+## Purpose
+
+This is one of the MOST important emotional sections.
+
+It separates the brand from:
+
+```text
+Generic architecture firms
+```
+
+This section says:
+
+```text
+Real humans build these structures.
+```
+
+---
+
+# Layout Concept
+
+Large documentary-style photography.
+
+Inspired by:
+
+* Pablo Luna community imagery
+* Human-centered editorial storytelling
+
+---
+
+# Structure
+
+## TOP
+
+Headline:
+
+```text
+Built by Human Hands
+```
+
+---
+
+## CENTER
+
+Massive warm photograph:
+
+```text
+Craftsmen weaving bamboo
+Team collaboration
+Hands working with materials
+Construction process
+```
+
+---
+
+## BOTTOM
+
+Narrative paragraph:
+
+```text
+Behind every structure is a collective
+of artisans, engineers, thinkers,
+and builders shaping architecture through craft.
+```
+
+---
+
+# Emotional Tone
+
+Warm.
+Human.
+Documentary-like.
+Honest.
+
+---
+
+# Animation
+
+Very subtle.
+
+```text
+Slow image parallax
+Gentle fade-in
+Warm light sweep
+```
+
+---
+
+# 10. STUDIO / TEAM STORY SECTION
+
+## Purpose
+
+This section introduces:
+
+```text
+The studio identity
+The people
+The philosophy behind the practice
+```
+
+---
+
+# Layout Direction
+
+Asymmetrical editorial split.
+
+---
+
+# LEFT SIDE
+
+Studio narrative.
+
+Example:
+
+```text
+Founded with a belief that architecture
+should exist in harmony with nature,
+Baans Infra combines engineering,
+craftsmanship, and environmental sensitivity.
+```
+
+---
+
+# RIGHT SIDE
+
+Minimal team collage.
+
+NOT corporate headshots.
+
+Instead:
+
+```text
+Studio moments
+Construction site moments
+Sketching
+Material exploration
+Conversations
+```
+
+---
+
+# Design Style
+
+```text
+Natural photography
+Warm grading
+Editorial layout spacing
+Minimal framing
+```
+
+---
+
+# 11. PRESS & RECOGNITION SECTION
+
+## Purpose
+
+This builds:
+
+```text
+Authority
+Trust
+Global recognition
+```
+
+---
+
+# Layout Direction
+
+Minimal editorial cards.
+
+Inspired by:
+
+* Pablo Luna press section
+* Magazine showcase layouts
+
+---
+
+# Each Press Card
+
+Contains:
+
+```text
+Magazine thumbnail
+Publication name
+Headline
+Year
+```
+
+---
+
+# Visual Style
+
+```css
+background: #f6f2ea;
+border-radius: 24px;
+padding: 20px;
+```
+
+Soft shadows only.
+
+---
+
+# Hover Interaction
+
+```text
+Card lifts slightly
+Image brightness increases
+Arrow icon animates
+```
+
+---
+
+# 12. TESTIMONIALS SECTION
+
+## Purpose
+
+This adds:
+
+```text
+Emotional reassurance
+Client trust
+Human credibility
+```
+
+---
+
+# Layout Style
+
+Luxury editorial carousel.
+
+---
+
+# Testimonial Card Structure
+
+```text
+Quote
+Client Name
+Project Type
+Location
+```
+
+---
+
+# Typography Style
+
+Large elegant quotation marks.
+
+Quote styling:
+
+```css
+font-family: Cormorant Garamond;
+font-style: italic;
+font-size: clamp(1.5rem, 3vw, 2.8rem);
+line-height: 1.5;
+```
+
+---
+
+# Animation
+
+```text
+Auto-sliding every 6s
+Very smooth transitions
+```
+
+---
+
+# 13. FAQ SECTION
+
+## Purpose
+
+Answer practical concerns without breaking luxury aesthetic.
+
+---
+
+# Layout Style
+
+Minimal accordion.
+
+Questions:
+
+```text
+What makes bamboo structurally reliable?
+How long do bamboo structures last?
+Can bamboo architecture work globally?
+How sustainable is bamboo construction?
+What types of projects do you design?
+```
+
+---
+
+# Accordion Animation
+
+```text
+Smooth height expansion
+Soft opacity fade
+Minimal icons
+```
+
+Avoid flashy accordions.
+
+---
+
+# 14. CTA EXPERIENCE BANNER
+
+## Purpose
+
+The final emotional push.
+
+Should feel:
+
+```text
+Cinematic
+Warm
+Invitational
+```
+
+---
+
+# Layout Concept
+
+Fullscreen or large-height banner.
+
+---
+
+# Background
+
+Large atmospheric architectural image.
+
+Golden-hour lighting.
+
+Soft blur overlay.
+
+---
+
+# Center Content
+
+Headline:
+
+```text
+Let's Build With Nature
+```
+
+Subtext:
+
+```text
+Architecture shaped through craft,
+engineering, and environmental harmony.
+```
+
+---
+
+# CTA Button
+
+```text
+[ Start Your Project ]
+```
+
+Button style:
+
+```css
+border: 1px solid rgba(255,255,255,0.4);
+background: rgba(255,255,255,0.08);
+backdrop-filter: blur(12px);
+```
+
+---
+
+# Animation
+
+```text
+Floating particles
+Slow background zoom
+Light rays moving subtly
+```
+
+---
+
+# 15. FOOTER SECTION
+
+## Purpose
+
+The footer should feel:
+
+```text
+Minimal
+Architectural
+Elegant
+```
+
+NOT like a typical SaaS footer.
+
+---
+
+# Layout Structure
+
+## LEFT
+
+Logo.
+
+Small philosophy statement.
+
+Social icons.
+
+---
+
+## CENTER
+
+Navigation links:
+
+```text
+Projects
+Studio
+Process
+Journal
+Contact
+```
+
+---
+
+## RIGHT
+
+Contact information.
+
+```text
+Email
+Phone
+Location
+```
+
+---
+
+# Background Style
+
+```css
+background: #0d120d;
+color: rgba(255,255,255,0.82);
+```
+
+---
+
+# 16. GLOBAL DESIGN SYSTEM
+
+# Typography
+
+## Primary Serif
+
+```text
+Cormorant Garamond
+```
+
+Usage:
+
+```text
+Headlines
+Quotes
+Editorial statements
+Luxury typography
+```
+
+---
+
+## Secondary Sans
+
+```text
+General Sans
+```
+
+Usage:
+
+```text
+Body text
+Navigation
+Annotations
+Buttons
+```
+
+---
+
+# Color Palette
+
+```css
+:root {
+  --forest-deep: #0c140c;
+  --forest-green: #1f3a1f;
+  --bamboo-gold: #c8a65a;
+  --earth-brown: #6a4b2a;
+  --mist: #e7e0d3;
+  --warm-white: #f6f2ea;
+  --text-dark: #1a1a1a;
+}
+```
+
+---
+
+# Spacing Philosophy
+
+Luxury websites feel luxurious because of:
+
+```text
+Whitespace
+Restraint
+Breathing room
+```
+
+Rules:
+
+```text
+Never overcrowd sections
+Massive vertical spacing
+Minimal visual noise
+```
+
+---
+
+# Border Radius System
+
+```css
+--radius-large: 32px;
+--radius-medium: 20px;
+--radius-small: 12px;
+```
+
+---
+
+# Shadows
+
+Soft only.
+
+```css
+box-shadow:
+0 10px 40px rgba(0,0,0,0.08);
+```
+
+Never harsh.
+
+---
+
+# 17. ANIMATION SYSTEM
+
+## Core Motion Philosophy
+
+Motion should feel:
+
+```text
+Organic
+Natural
+Cinematic
+Slow
+Intentional
+```
+
+NOT:
+
+```text
+Tech startup motion
+Over-energetic transitions
+Bouncy UI
+```
+
+---
+
+# Recommended Libraries
+
+```text
+GSAP
+ScrollTrigger
+Lenis
+Framer Motion
+```
+
+---
+
+# Animation Types
+
+## Scroll Reveal
+
+```text
+Fade upward
+Opacity transitions
+Parallax movement
+```
+
+---
+
+## Image Motion
+
+```text
+Slow scale movement
+Directional parallax
+Warm light sweeps
+```
+
+---
+
+## SVG Animation
+
+```text
+Line drawing
+Sketch reveals
+Organic path motion
+```
+
+---
+
+# 18. MOBILE EXPERIENCE STRATEGY
+
+Mobile should NOT attempt the full cinematic complexity.
+
+Instead:
+
+```text
+Simplified storytelling
+Reduced animations
+Prioritized readability
+Fast performance
+```
+
+---
+
+# Mobile Rules
+
+```text
+Larger tap areas
+Reduced parallax
+Simplified timelines
+Stacked layouts
+Optimized image loading
+```
+
+---
+
+# 19. FINAL EMOTIONAL EXPERIENCE
+
+The complete website journey should feel like:
+
+```text
+Walking through an architectural documentary.
+```
+
+The user should experience:
+
+```text
+Nature
+Craftsmanship
+Humanity
+Luxury
+Calmness
+Wonder
+```
+
+NOT:
+
+```text
+Corporate architecture branding
+Generic portfolios
+Over-designed interactions
+Tech startup aesthetics
+```
+
+---
+
+# 20. FINAL DESIGN PRINCIPLES
+
+## 01 — Nature Is The Main Character
+
+Architecture supports nature.
+Not the opposite.
+
+---
+
+## 02 — Humans Matter
+
+Always show:
+
+```text
+Craft
+Hands
+People
+Emotion
+```
+
+---
+
+## 03 — Luxury Through Restraint
+
+Luxury is:
+
+```text
+Whitespace
+Typography
+Pacing
+Material honesty
+```
+
+Not excessive decoration.
+
+---
+
+## 04 — Every Section Must Feel Intentional
+
+No filler.
+
+Every section should answer:
+
+```text
+What emotion does this create?
+What trust does this build?
+What story does this continue?
+```
+
+---
+
+# FINAL LANDING PAGE FLOW SUMMARY
+
+| Section        | Emotion      | Purpose               |
+| -------------- | ------------ | --------------------- |
+| Hero           | Awe          | Create immersion      |
+| Philosophy     | Calm trust   | Explain vision        |
+| Principles     | Intelligence | Explain values        |
+| Showcase       | Wonder       | Reveal architecture   |
+| Process        | Credibility  | Explain methodology   |
+| Sustainability | Trust        | Material intelligence |
+| Projects       | Exploration  | Portfolio discovery   |
+| Craftsmanship  | Humanity     | Emotional connection  |
+| Studio Story   | Identity     | Brand personality     |
+| Press          | Authority    | Social proof          |
+| Testimonials   | Reassurance  | Client trust          |
+| FAQ            | Clarity      | Reduce friction       |
+| CTA Banner     | Inspiration  | Conversion            |
+| Footer         | Completion   | Elegant closure       |
+
+---
+
+> *"The website should not feel designed.
+> It should feel discovered — like architecture emerging naturally from the forest itself."*
+
+---
+
+# END OF COMPLETE LANDING PAGE REPORT

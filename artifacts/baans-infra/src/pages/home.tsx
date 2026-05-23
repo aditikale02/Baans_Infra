@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { motion, useScroll, useTransform, useSpring, useMotionValueEvent, AnimatePresence } from "framer-motion";
 import { Volume2, VolumeX, ArrowRight } from "lucide-react";
+import { BelowFold } from "@/components/BelowFold";
 
 // Add a simple hook for scroll progress based on element bounds
 const useScrollProgress = (ref: React.RefObject<HTMLElement>) => {
@@ -578,91 +579,7 @@ export default function Home() {
       </div>
 
       {/* BELOW THE FOLD SECTION */}
-      <section className="relative z-10 bg-[#0a1a0a] min-h-screen py-32 px-6 md:px-16 lg:px-32">
-        <div className="max-w-7xl mx-auto">
-          
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center mb-40">
-            <div>
-              <h3 className="font-serif text-5xl md:text-6xl text-[#f2f0e6] font-light italic mb-8">
-                Grown, not manufactured.
-              </h3>
-              <div className="space-y-6 text-[#f2f0e6]/70 font-sans text-lg font-light leading-relaxed max-w-xl">
-                <p>
-                  We believe that the future of architecture lies in its past. Bamboo is a miracle of engineering—stronger than steel by weight, flexible enough to withstand earthquakes, and capable of regenerating itself in mere months.
-                </p>
-                <p>
-                  At Baans Infra, we do not force nature into rigid, synthetic molds. We listen to the material, bending it into breathtaking organic forms that breathe, live, and inspire awe.
-                </p>
-              </div>
-            </div>
-            
-            <div className="relative aspect-[3/4] rounded-2xl overflow-hidden group">
-              <div className="absolute inset-0 bg-[#c8a96e]/10 mix-blend-overlay z-10 group-hover:bg-transparent transition-colors duration-700" />
-              {/* Fallback pattern for when images aren't loaded */}
-              <div className="w-full h-full bg-[#112211] flex items-center justify-center">
-                <div className="w-full h-full opacity-20" style={{ backgroundImage: "repeating-linear-gradient(45deg, #1b381b 0, #1b381b 2px, transparent 2px, transparent 10px)" }} />
-              </div>
-              <img 
-                src="https://images.unsplash.com/photo-1623910271101-7d1c68e99b0c?q=80&w=2070&auto=format&fit=crop" 
-                alt="Architectural bamboo structure"
-                className="absolute inset-0 w-full h-full object-cover grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000 scale-105 group-hover:scale-100"
-              />
-            </div>
-          </div>
-
-          <div className="border-t border-[#c8a96e]/20 pt-32 mb-40">
-            <h3 className="text-sm font-sans tracking-[0.3em] text-[#c8a96e] uppercase mb-16">Our Philosophy</h3>
-            
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-24">
-              {[
-                { title: "Honest Materials", desc: "Sourced sustainably, treated naturally, assembled with respect. We leave the node intact." },
-                { title: "Parametric Craft", desc: "Combining computational design algorithms with generational hand-weaving techniques." },
-                { title: "Living Spaces", desc: "Structures that breathe. Designs that age gracefully. Architecture that returns to earth." }
-              ].map((item, idx) => (
-                <div key={idx} className="group cursor-default">
-                  <div className="text-[#c8a96e] font-serif text-3xl italic mb-6 opacity-50 group-hover:opacity-100 transition-opacity">0{idx + 1}</div>
-                  <h4 className="text-2xl font-serif text-[#f2f0e6] mb-4">{item.title}</h4>
-                  <p className="text-[#f2f0e6]/60 font-light leading-relaxed">{item.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="bg-[#112211] rounded-3xl p-12 md:p-24 text-center border border-[#c8a96e]/10 relative overflow-hidden">
-            <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: "repeating-linear-gradient(90deg, #c8a96e 0, #c8a96e 1px, transparent 1px, transparent 40px)" }} />
-            
-            <h3 className="font-serif text-4xl md:text-5xl italic text-[#f2f0e6] mb-8 relative z-10">
-              Ready to build something extraordinary?
-            </h3>
-            <p className="text-[#f2f0e6]/70 mb-12 max-w-2xl mx-auto font-light relative z-10">
-              Whether you are envisioning an eco-resort, a monumental pavilion, or a private sanctuary, our architects and craftsmen are ready to bring it to life.
-            </p>
-            <button 
-              className="relative z-10 inline-block px-10 py-5 bg-[#c8a96e] text-[#0a1a0a] font-medium tracking-widest uppercase text-sm rounded-none hover:bg-[#e8c98e] transition-colors"
-              data-testid="button-contact"
-            >
-              Initiate Dialogue
-            </button>
-          </div>
-
-        </div>
-      </section>
-
-      {/* Footer */}
-      <footer className="bg-[#050a06] py-16 px-6 md:px-16 lg:px-32 border-t border-[#c8a96e]/10">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-          <div className="font-serif tracking-[0.4em] text-sm text-[#f2f0e6]/50">BAANS INFRA</div>
-          <div className="flex gap-8 text-sm font-light tracking-wider text-[#f2f0e6]/40 uppercase">
-            <a href="#" className="hover:text-[#c8a96e] transition-colors">Projects</a>
-            <a href="#" className="hover:text-[#c8a96e] transition-colors">Studio</a>
-            <a href="#" className="hover:text-[#c8a96e] transition-colors">Journal</a>
-            <a href="#" className="hover:text-[#c8a96e] transition-colors">Contact</a>
-          </div>
-          <div className="text-[#f2f0e6]/30 text-xs font-light">
-            © {new Date().getFullYear()} Baans Infra. All rights reserved.
-          </div>
-        </div>
-      </footer>
+      <BelowFold />
 
       {/* Global styles for specific animations */}
       <style dangerouslySetInnerHTML={{__html: `
